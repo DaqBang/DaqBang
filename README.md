@@ -1,126 +1,112 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=0:d71921,100:1e5bff" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:ff1e3c,100:1e5bff&text=Ketick&fontColor=ffffff&fontSize=70&fontAlignY=38&desc=Developer%20PWA%20%26%20Android&descAlignY=58&descSize=20" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=DotGothic16&size=44&duration=3000&pause=1500&color=FFFFFF&center=true&vCenter=true&width=520&height=80&lines=KETICK;K+E+T+I+C+K" alt="KETICK"/>
+<a href="https://github.com/DaqBang">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=FF4D6A&center=true&vCenter=true&width=460&lines=Bina+sistem+terus+dari+telefon;PWA+ERP+untuk+SME;Launcher+Android+custom;Platform+AI+multi-agent" alt="Typing SVG"/>
+</a>
 
-<img src="https://readme-typing-svg.demolab.com?font=DotGothic16&size=16&pause=1000&color=D71921&center=true&vCenter=true&width=520&lines=KAREN+%2F%2F+ONLINE;SPIDER-SENSE+%2F%2F+ACTIVE;BUILDING+FROM+PHONE+%2F%2F+ALWAYS" alt="status"/>
-
-<br>
-
-![](https://img.shields.io/badge/●_STATUS-ONLINE-d71921?style=flat-square&labelColor=000000)
-![](https://img.shields.io/badge/LOCATION-MALAYSIA-ffffff?style=flat-square&labelColor=000000)
-![](https://img.shields.io/badge/STACK-PWA_×_ANDROID-1e5bff?style=flat-square&labelColor=000000)
+![Malaysia](https://img.shields.io/badge/📍_Malaysia-0d1117?style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/DaqBang?style=for-the-badge&color=1e5bff&labelColor=0d1117)
+![Repos](https://img.shields.io/badge/Repos-11-ff1e3c?style=for-the-badge&labelColor=0d1117)
 
 </div>
 
-<br>
+---
 
-<div align="center">
+## 👨‍💻 Tentang Aku
 
-<pre>
-┌─────────────────────────────────────────┐
-│  KAREN HUD v1.0                         │
-│  ─────────────────────────────────────  │
-│  USER ........ KETICK                   │
-│  MODE ........ BUILD                    │
-│  FOCUS ....... PWA · ANDROID · AI       │
-│  WORKFLOW .... PHONE-ONLY               │
-│  SENSE ....... TINGLING ●               │
-└─────────────────────────────────────────┘
-</pre>
+Developer dari Malaysia yang bina app dan sistem terus dari telefon. Fokus pada **PWA untuk perniagaan kecil** dan **Android custom**.
 
-</div>
+---
 
-<br>
-
-## ◐ PROJEK
+## 🚀 Projek
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**● [KETICK](https://github.com/DaqBang/Ketick)**<br>
-PWA ERP untuk SME (BizPro). Offline-first, JAMstack, Service Worker.
+### 🧾 [Ketick](https://github.com/DaqBang/Ketick)
+PWA ERP untuk SME (BizPro). Offline-first, JAMstack, Tailwind CSS, Chart.js dan Service Worker.
 
 </td>
 <td width="50%" valign="top">
 
-**● [LLMHUB](https://github.com/DaqBang/LLMHub)**<br>
-API LLM percuma dengan auto-fallback antara provider.
+### 🤖 [LLMHub](https://github.com/DaqBang/LLMHub)
+Gabungkan API LLM percuma dengan auto-fallback bila satu provider kehabisan token.
 
 </td>
 </tr>
 </table>
 
-## ◐ LAUNCHERS
+---
+
+## 📱 Android Launchers
+
+Dibina dengan Kotlin + GitHub Actions.
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-**● [REDMI-KAREN](https://github.com/DaqBang/Redmi-Karen)**<br>
-Karen HUD, OLED merah-biru-hitam.
+**[Redmi-Karen](https://github.com/DaqBang/Redmi-Karen)**
+Gaya Karen HUD, palet merah-biru-hitam OLED.
 
 </td>
 <td width="33%" valign="top">
 
-**● [MIPAD-LAUNCHER](https://github.com/DaqBang/MiPad-Launcher)**<br>
-Tablet, 4 mod, PIN berasingan.
+**[MiPad-Launcher](https://github.com/DaqBang/MiPad-Launcher)**
+Launcher tablet dengan 4 mod dan PIN berasingan.
 
 </td>
 <td width="33%" valign="top">
 
-**● [GLASS-TV-HOME](https://github.com/DaqBang/glass-tv-home)**<br>
-Android TV gaya tvOS.
+**[glass-tv-home](https://github.com/DaqBang/glass-tv-home)**
+Launcher Android TV gaya tvOS (fork yang aku ubah suai).
 
 </td>
 </tr>
 </table>
 
-## ◐ STACK
+---
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
-![](https://img.shields.io/badge/JS-ffffff?style=flat-square&logo=javascript&logoColor=black&labelColor=000000)
-![](https://img.shields.io/badge/KOTLIN-d71921?style=flat-square&logo=kotlin&logoColor=white&labelColor=000000)
-![](https://img.shields.io/badge/JAVA-ffffff?style=flat-square&logo=openjdk&logoColor=black&labelColor=000000)
-![](https://img.shields.io/badge/TAILWIND-1e5bff?style=flat-square&logo=tailwindcss&logoColor=white&labelColor=000000)
-![](https://img.shields.io/badge/PWA-d71921?style=flat-square&logo=pwa&logoColor=white&labelColor=000000)
-![](https://img.shields.io/badge/ACTIONS-ffffff?style=flat-square&logo=githubactions&logoColor=black&labelColor=000000)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 </div>
 
-## ◐ STATS
+---
+
+## 📊 Statistik
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=DaqBang&show_icons=true&hide_border=true&bg_color=000000&title_color=d71921&icon_color=1e5bff&text_color=ffffff&text_bold=false" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaqBang&layout=compact&hide_border=true&bg_color=000000&title_color=d71921&text_color=ffffff" />
-
-<br>
-
-<img src="https://streak-stats.demolab.com?user=DaqBang&hide_border=true&background=000000&ring=d71921&fire=1e5bff&currStreakLabel=d71921&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" height="165" />
-
-<br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DaqBang&bg_color=000000&color=ffffff&line=d71921&point=1e5bff&area=true&hide_border=true" width="95%" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=DaqBang&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff4d6a&icon_color=1e5bff&text_color=c9d1d9" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaqBang&layout=compact&hide_border=true&bg_color=0d1117&title_color=ff4d6a&text_color=c9d1d9" />
 
 </div>
 
-## ◐ SEDANG DIBINA
+---
+
+## 🎯 Sedang Dibina
+
+- 📞 App stok Android sendiri, bermula dengan Dialer
+- 🧠 Platform multi-agent AI
 
 <div align="center">
 
-<pre>
-[■■■■■□□□□□]  Stock apps Android (Dialer dulu)
-[■■■□□□□□□□]  Platform multi-agent AI
-</pre>
+### 📫 Terbuka untuk kolaborasi
 
-<br>
-
-`TERBUKA UNTUK KOLABORASI`
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=0:1e5bff,100:d71921" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:1e5bff,100:ff1e3c&section=footer" width="100%"/>
 
 </div>
